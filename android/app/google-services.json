@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "703638849705",
+    "project_id": "learnhub-wpx6r5",
+    "storage_bucket": "learnhub-wpx6r5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703638849705:android:1ec64cd86349563626c1b8",
+        "android_client_info": {
+          "package_name": "com.mycompany.learnhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8TgsLwIWisZgMN3BV5W3zdjrqTmDq0j0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
